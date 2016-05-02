@@ -18,4 +18,4 @@ Cálculo com prefixo de notação:
 
 Existe algum erro com o uso de ponto para separação de casas decimais que não consegui resolver. Utilize vírgula se precisar separar com casas decimais.
 
-
+Para qualquer outra dúvida, envie um e-mail para andre.szlima@hotmail.com
