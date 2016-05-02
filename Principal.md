@@ -1,6 +1,6 @@
 Bem vindo ao tutorial de uso da Calculadora de Regra de 3!
 
-![](http://imgur.com/WKMgBDg.jpg)
+![](http://imgur.com/DDH71tf.jpg)
 
 Essa calculadora dispõe atualmente de dois módulos: 
 - Cálculo com notação científica 
@@ -8,7 +8,7 @@ Essa calculadora dispõe atualmente de dois módulos:
 
 Cálculo com notação científica:
 
-![](http://imgur.com/WKMgBDg.jpg)
+![](http://imgur.com/NTbaKbm.jpg)
 
 Cálculo com prefixo de notação:
 
